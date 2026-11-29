@@ -44,6 +44,8 @@
 
 [demo/shopping-turn-replay.html](./demo/shopping-turn-replay.html) 是一个单页演示，按步回放购物助手 agent loop：每一步显示模型上下文、agent 运行时、页面和业务库的变化，并标出哪些是 DeepSeek Harness 现有接口、哪些要自己实现。下载后用浏览器打开即可；默认走64步的入门路线，可以切到完整的187步。字体从 Google Fonts 加载，离线时使用系统字体。
 
+不想下载时，可以直接打开[在线预览](https://claude.ai/code/artifact/90e23e94-72ce-42a1-819e-d3c71efc8338)。在线版本是 Claude 上发布的同一个演示，拿到链接的人都能打开；演示更新时，链接保持不变。
+
 ## 版本与验证边界
 
 框架依据 DeepSeek Harness `ce7073d51254c26cd63b22a60835b8f948deb447`，业务设计参考 commerce-agents `fd4d59224ab96b43c6dc6888207c67b3bd5a24cf`。将两个源码仓库放在本目录的同级目录，正文中的相对源码链接即可使用。
